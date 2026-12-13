@@ -9,8 +9,8 @@ export function cosineSimilarity(a: number[], b: number[]) {
 
     for (let i = 0; i < a.length; i++) {
         dotA += a[i] * b[i];
-        normA = a[i] * a[i];
-        normB = b[i] * b[i];
+        normA += a[i] * a[i];
+        normB += b[i] * b[i];
     }
 
     if (normA === 0 || normB === 0) {
